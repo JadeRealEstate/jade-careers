@@ -5,8 +5,8 @@ import { team as IMG_TEAM, tote as IMG_TOTE } from './img.js';
 
 const SITE = 'https://careers.jaderealestate.com';
 const BOOK = 'https://client.jaderealestate.com/book/emilie';
-const DEMO = 'https://agentapp.jaderealestate.com/jade-demo';
-const CLIENT_DEMO = 'https://agentapp.jaderealestate.com/demo';
+const DEMO = 'https://agentapp.jaderealestate.com/demo';
+const CLIENT_DEMO = 'https://agentapp.jaderealestate.com/client-demo';
 const NET = 'https://www.jaderealestate.com/netvaluation';
 const COMPARE = 'https://www.jaderealestate.com/brokerage-tools';
 const MAIN = 'https://www.jaderealestate.com';
